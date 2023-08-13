@@ -1,0 +1,1 @@
+Welcome to WikiWiki, the free online encyclopedia
